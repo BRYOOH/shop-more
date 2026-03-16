@@ -1,3 +1,4 @@
+import { Footer } from "../Components/Footer";
 import { Header } from "../Components/Header";
 
 type Props = {
@@ -8,9 +9,10 @@ const DashboardLayout = ({children}: Props) => {
     return (
         <>
         <Header />
-        <main className="px-3 lg:px-14">
+        <main className="w-full">
         {children}
         </main>
+        <Footer/>
         </>
     )
 }
